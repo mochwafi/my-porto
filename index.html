@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mochammad Wafi — Portofolio</title>
+    <meta
+      name="description"
+      content="Website portofolio pribadi Mochammad Wafi Zainudin (mochwafi.my.id): lulusan S1 Teknik Elektro berpengalaman dalam logistik, administrasi data, K3/HSE, dan pengembangan web."
+    />
+    <meta property="og:title" content="Mochammad Wafi — Portofolio" />
+    <meta
+      property="og:description"
+      content="Website portofolio pribadi Mochammad Wafi Zainudin (mochwafi.my.id): lulusan S1 Teknik Elektro berpengalaman dalam logistik, administrasi data, K3/HSE, dan pengembangan web."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('wafi-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAFAFA] text-[#111111] antialiased dark:bg-[#0B0B0C] dark:text-[#F5F5F4]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
